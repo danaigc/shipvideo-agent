@@ -1,0 +1,4 @@
+interface:
+  display_name: "ShipVideo Workflow"
+  short_description: "APIMart short-video production workflow"
+  default_prompt: "Use this skill to create a new APIMart video project from a story outline: write the script and shot list, generate image assets with GPT-Image-2, generate Seedance 2.0 video segments, retry stuck tasks after 20 minutes, and merge the final vertical video."

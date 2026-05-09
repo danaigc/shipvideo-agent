@@ -1,0 +1,36 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# OS/editor noise
+.DS_Store
+*.log
+
+# Python/runtime cache
+__pycache__/
+*.py[cod]
+
+# Generated video project resources. Keep scripts, manifests, prompts,
+# edit scripts, and rules in git; keep heavy/generated assets local.
+project/**/02_resources_资源/
+project/**/03_materials_素材/
+project/**/04_segments_片段/
+project/**/05_edits_剪辑工程/audio/
+project/**/05_edits_剪辑工程/normalized_segments*/
+project/**/05_edits_剪辑工程/normalized_sync*/
+project/**/06_outputs_成片/
+
+# Media outputs and source assets
+*.mp4
+*.mov
+*.m4v
+*.wav
+*.mp3
+*.aac
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif

@@ -1,0 +1,37 @@
+{
+  "project_slug": "example-short-video",
+  "version": "v1",
+  "image_defaults": {
+    "model": "gpt-image-2",
+    "size": "9:16",
+    "resolution": "2k"
+  },
+  "video_defaults": {
+    "model": "doubao-seedance-2.0",
+    "size": "9:16",
+    "resolution": "720p",
+    "generate_audio": true,
+    "return_last_frame": true
+  },
+  "image_tasks": [
+    {
+      "id": "char_mom_v1",
+      "output": "03_materials_素材/character_refs/char_mom_v1.png",
+      "prompt": "竖屏9:16，影视写实角色定妆照，50岁左右中国普通母亲，朴素围裙，真实生活感。"
+    },
+    {
+      "id": "scene_home_kitchen_v1",
+      "output": "03_materials_素材/reference_images/scene_home_kitchen_v1.png",
+      "prompt": "竖屏9:16，影视写实，中国普通家庭厨房，清晨自然光，真实生活痕迹。"
+    }
+  ],
+  "segments": [
+    {
+      "id": "S01",
+      "duration": 8,
+      "image_refs": ["char_mom_v1", "scene_home_kitchen_v1"],
+      "output": "04_segments_片段/S01_v1.mp4",
+      "prompt": "影视写实风格，竖屏9:16，中文台词，无字幕，无背景音乐，仅保留环境音效。[00:00-00:04]镜头：中景。动作：妈妈在厨房忙。神态：疲惫。音效：锅铲声。台词：无台词。[00:04-00:08]镜头：近景。动作：她回头。神态：忍住情绪。音效：水声。台词：无台词。"
+    }
+  ]
+}
